@@ -338,7 +338,7 @@ function calculate(finalAnswer = false) {
         }
 
     } catch (error) {
-        resultDisplay.textContent = error.message;
+        result.textContent = error.message;
     }
 }
 
