@@ -1,5 +1,3 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -148,7 +146,7 @@ footer {
         <button onclick="addNumber('1')">1</button>
         <button onclick="addNumber('2')">2</button>
         <button onclick="addNumber('3')">3</button>
-        <button class="equal" onclick="calculate()">=</button>
+        <button class="equal" onclick="calculate(true)">=</button>
 
         <button class="zero" onclick="addNumber('0')">0</button>
         <button onclick="addDecimal()">.</button>
@@ -313,7 +311,7 @@ function calculate(finalAnswer = false) {
         }
 
     } catch (error) {
-        result.textContent = finalAnswer ? "Error" : "0";
+        resultDisplay.textContent = error.message;
     }
 }
 
